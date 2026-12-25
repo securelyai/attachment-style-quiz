@@ -1,5 +1,6 @@
 {
   "name": "attachment-style-quiz",
+  "mcpName": "app.securelyai/attachment-style-quiz",
   "version": "0.1.0",
   "description": "A 24-item attachment style quiz with original wording and a scorer for self-reflection. TypeScript library and MCP server.",
   "license": "MIT",
