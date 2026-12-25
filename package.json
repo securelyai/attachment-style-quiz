@@ -1,7 +1,7 @@
 {
   "name": "attachment-style-quiz",
   "mcpName": "app.securelyai/attachment-style-quiz",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A 24-item attachment style quiz with original wording and a scorer for self-reflection. TypeScript library and MCP server.",
   "license": "MIT",
   "homepage": "https://securelyai.app/",
@@ -19,7 +19,8 @@
     "relationships",
     "self-reflection",
     "mcp",
-    "mcp-server"
+    "mcp-server",
+    "pi-package"
   ],
   "type": "module",
   "exports": {
@@ -31,6 +32,11 @@
   "types": "./dist/index.d.ts",
   "bin": {
     "attachment-style-quiz": "dist/mcp.js"
+  },
+  "pi": {
+    "extensions": [
+      "./dist/pi.js"
+    ]
   },
   "files": [
     "dist",

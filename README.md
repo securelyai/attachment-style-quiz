@@ -73,6 +73,14 @@ There is a single tool, `score_attachment_quiz`. Called with `{}`, it returns th
 
 Answers are scored on your machine by this process; it saves nothing and sends nothing over the network itself.
 
+## Use with pi
+
+```sh
+pi install npm:attachment-style-quiz
+```
+
+After that, [pi](https://pi.dev) can run the quiz in a session: ask to take it, and the `score_attachment_quiz` tool supplies the 24 statements, then turns your replies into a style and two averages. Every result carries the reminder that this is self-reflection and not a diagnosis. With pi, your answers pass through whichever model you have selected.
+
 ## License
 
 Released under the MIT license. attachment-style-quiz comes from the team at Securely (https://securelyai.app/).
