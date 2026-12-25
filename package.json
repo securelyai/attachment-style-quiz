@@ -1,0 +1,59 @@
+{
+  "name": "attachment-style-quiz",
+  "version": "0.1.0",
+  "description": "A 24-item attachment style quiz with original wording and a scorer for self-reflection. TypeScript library and MCP server.",
+  "license": "MIT",
+  "homepage": "https://securelyai.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/securelyai/attachment-style-quiz.git"
+  },
+  "bugs": {
+    "url": "https://github.com/securelyai/attachment-style-quiz/issues"
+  },
+  "keywords": [
+    "attachment-style",
+    "attachment-theory",
+    "quiz",
+    "relationships",
+    "self-reflection",
+    "mcp",
+    "mcp-server"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "attachment-style-quiz": "dist/mcp.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
