@@ -1,0 +1,16 @@
+[package]
+name = "attachment-style-quiz"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Items and scorer for a 24-statement attachment style quiz with original wording, for self-reflection. Not a diagnosis."
+license = "MIT"
+homepage = "https://securelyai.app/"
+repository = "https://github.com/securelyai/attachment-style-quiz"
+documentation = "https://docs.rs/attachment-style-quiz"
+readme = "README.md"
+keywords = ["attachment-style", "attachment-theory", "quiz", "relationships", "self-reflection"]
+categories = ["algorithms"]
+include = ["/src", "/README.md", "/LICENSE"]
+
+[dependencies]
